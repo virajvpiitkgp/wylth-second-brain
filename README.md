@@ -2,7 +2,7 @@
 
 A "second brain" for Claude, built for Wylth's mutual fund distributors (MFDs), following Nate Herk's four Cs: context, connections, capabilities, cadence. It was used to produce a 32-second reel, "Before the call".
 
-**Live site (reel, routing demo, file browser, audit):** see the repository's GitHub Pages link in the sidebar.
+**Live site (reel, routing demo, file browser, audit):** https://virajvpiitkgp.github.io/wylth-second-brain/
 
 ## How to use it
 Create a Claude Project, paste `CLAUDE.md` into Project Instructions, and upload the files below. `CLAUDE.md` holds the routing map that tells Claude which file answers which request.
